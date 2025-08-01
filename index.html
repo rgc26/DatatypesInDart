@@ -1,0 +1,499 @@
+<!doctype html>
+
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, minimum-scale=1.0, initial-scale=1.0, user-scalable=yes">
+  <meta name="theme-color" content="#4F7DC9">
+  <meta charset="UTF-8">
+  <title>Data Types in Dart Tutorial</title>
+  <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Source+Code+Pro:400|Roboto:400,300,400italic,500,700|Roboto+Mono">
+  <link rel="stylesheet" href="//fonts.googleapis.com/icon?family=Material+Icons">
+  <link rel="stylesheet" href="https://storage.googleapis.com/claat-public/codelab-elements.css">
+  <style>
+    .success {
+      color: #1e8e3e;
+    }
+    .error {
+      color: red;
+    }
+  </style>
+</head>
+<body>
+  <google-codelab-analytics gaid="UA-49880327-14" ga4id=""></google-codelab-analytics>
+  <google-codelab codelab-gaid=""
+                  codelab-ga4id=""
+                  id="datatypes-in-dart"
+                  title="Data Types in Dart Tutorial"
+                  environment="web"
+                  feedback-link="https://github.com/your-repo">
+    
+      <google-codelab-step label="Overview" duration="3">
+        <p>Welcome to the comprehensive Data Types in Dart Tutorial! This codelab will teach you everything you need to know about data types in Dart programming language. Data types are fundamental to programming as they help categorize and organize different types of data in your code.</p>
+<p><strong>What you'll learn:</strong></p>
+<ul>
+<li>Understanding what data types are and their importance</li>
+<li>All built-in data types in Dart (Numbers, Strings, Booleans, Lists, Maps, Sets, Runes, Null)</li>
+<li>Working with Numbers (int, double, num) and rounding</li>
+<li>String manipulation and special characters</li>
+<li>Type conversion between different data types</li>
+<li>Collections (Lists, Maps, Sets) and their operations</li>
+<li>The <code>var</code> keyword and type inference</li>
+<li>Runtime type checking</li>
+<li>Static vs Dynamic typing in Dart</li>
+</ul>
+<p><strong>Prerequisites:</strong></p>
+<ul>
+<li>Basic understanding of programming concepts</li>
+<li>Familiarity with Dart syntax (from previous tutorials)</li>
+</ul>
+<p><strong>Positive</strong><br>
+: This tutorial provides a comprehensive foundation for understanding all data types in Dart, which is essential for writing robust and efficient code!</p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Understanding Data Types" duration="4">
+        <p>Data types help you categorize all the different types of data you use in your code. For example, numbers, texts, symbols, etc. The data type specifies what type of value will be stored by the variable. Each variable has its data type.</p>
+<h3 is-upgraded>What are Data Types?</h3>
+<p>Data types are categories that define what kind of data a variable can hold. They help the compiler understand how to store and manipulate the data efficiently.</p>
+<h3 is-upgraded>Built-In Data Types in Dart</h3>
+<p>Dart supports the following built-in data types:</p>
+<ol type="1">
+<li><strong>Numbers</strong> - int, double, num</li>
+<li><strong>Strings</strong> - String</li>
+<li><strong>Booleans</strong> - bool</li>
+<li><strong>Lists</strong> - List</li>
+<li><strong>Maps</strong> - Map</li>
+<li><strong>Sets</strong> - Set</li>
+<li><strong>Runes</strong> - runes</li>
+<li><strong>Null</strong> - null</li>
+</ol>
+<p><strong>Positive</strong><br>
+: Understanding data types is crucial for writing efficient and bug-free Dart code!</p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Numbers in Dart" duration="5">
+        <p>When you need to store numeric values in Dart, you can use either <code>int</code> or <code>double</code>. Both <code>int</code> and <code>double</code> are subtypes of <strong>num</strong>. You can use <code>num</code> to store both <code>int</code> or <code>double</code> values.</p>
+<h3 is-upgraded>Number Types</h3>
+<ul>
+<li><strong>int</strong>: Integer values (whole numbers without decimal points)</li>
+<li><strong>double</strong>: Floating-point values (numbers with decimal points)</li>
+<li><strong>num</strong>: Can store both int and double values</li>
+</ul>
+<h3 is-upgraded>Working with Numbers</h3>
+<pre><code language="language-dart" class="language-dart">void main() {
+// Declaring Variables  
+int num1 = 100; // without decimal point.
+double num2 = 130.2; // with decimal point.
+num num3 = 50;
+num  num4 = 50.4;  
+
+// For Sum   
+num sum = num1 + num2 + num3 + num4;
+   
+// Printing Info   
+print("Num 1 is $num1");
+print("Num 2 is $num2");  
+print("Num 3 is $num3");  
+print("Num 4 is $num4");  
+print("Sum is $sum");  
+   
+}
+</code></pre>
+<p><strong>Output:</strong></p>
+<pre><code>Num 1 is 100
+Num 2 is 130.2
+Num 3 is 50
+Num 4 is 50.4
+Sum is 330.59999999999997
+</code></pre>
+<p><strong>Positive</strong><br>
+: The <code>num</code> type is very flexible and can handle both integers and floating-point numbers!</p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Strings in Dart" duration="6">
+        <p>String helps you to store text data. You can store values like "I love dart", "New York 2140" in String. You can use single or double quotes to store string in Dart.</p>
+<h3 is-upgraded>Basic String Usage</h3>
+<pre><code language="language-dart" class="language-dart">void main() {
+// Declaring Values     
+String schoolName = "Diamond School";
+String address = "New York 2140";   
+
+// Printing Values
+print("School name is $schoolName and address is $address");   
+}
+</code></pre>
+<p><strong>Output:</strong></p>
+<pre><code>School name is Diamond School and address is New York 2140
+</code></pre>
+<h3 is-upgraded>Multi-Line Strings</h3>
+<p>If you want to create a multi-line String in Dart, you can use triple quotes with either single or double quotation marks:</p>
+<pre><code language="language-dart" class="language-dart">void main() {
+// Multi Line Using Single Quotes   
+String multiLineText = '''
+This is Multi Line Text
+with 3 single quote
+I am also writing here.
+''';
+   
+// Multi Line Using Double Quotes   
+String otherMultiLineText = """
+This is Multi Line Text
+with 3 double quote
+I am also writing here.
+""";
+   
+// Printing Information   
+print("Multiline text is $multiLineText");
+print("Other multiline text is $otherMultiLineText");
+}
+</code></pre>
+<p><strong>Positive</strong><br>
+: Strings are essential for text processing and user interface development!</p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Type Conversion in Dart" duration="5">
+        <p>In Dart, type conversion allows you to convert one data type to another type. For example, to convert String to int, int to String or String to bool, etc.</p>
+<h3 is-upgraded>Convert String to Int</h3>
+<pre><code language="language-dart" class="language-dart">void main() {
+String strvalue = "1";
+print("Type of strvalue is ${strvalue.runtimeType}");   
+int intvalue = int.parse(strvalue);
+print("Value of intvalue is $intvalue");
+print("Type of intvalue is ${intvalue.runtimeType}");
+}
+</code></pre>
+<p><strong>Output:</strong></p>
+<pre><code>Type of strvalue is String
+Value of intvalue is 1
+Type of intvalue is int
+</code></pre>
+<h3 is-upgraded>Convert Int to String</h3>
+<pre><code language="language-dart" class="language-dart">void main() {
+int one = 1;
+print("Type of one is ${one.runtimeType}");
+String oneInString = one.toString(); 
+print("Value of oneInString is $oneInString");
+print("Type of oneInString is ${oneInString.runtimeType}");
+}
+</code></pre>
+<p><strong>Positive</strong><br>
+: Type conversion is essential when working with user input, which is always received as strings!</p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Booleans in Dart" duration="3">
+        <p>In Dart, boolean holds either true or false value. You can write the <strong>bool</strong> keyword to define the boolean data type. You can use boolean if the answer is true or false.</p>
+<h3 is-upgraded>When to Use Booleans</h3>
+<p>Consider the answer to the following questions:</p>
+<ul>
+<li>Are you married?</li>
+<li>Is the door open?</li>
+<li>Does a cat fly?</li>
+<li>Is the traffic light green?</li>
+<li>Are you older than your father?</li>
+</ul>
+<p><strong>These all are yes/no questions. It's a good idea to store them in boolean.</strong></p>
+<h3 is-upgraded>Boolean Example</h3>
+<pre><code language="language-dart" class="language-dart">void main() {
+bool isMarried = true;
+print("Married Status: $isMarried");
+}
+</code></pre>
+<p><strong>Output:</strong></p>
+<pre><code>Married Status: true
+</code></pre>
+<p><strong>Positive</strong><br>
+: Booleans are perfect for representing binary states and conditions in your programs!</p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Lists in Dart" duration="4">
+        <p>The list holds multiple values in a single variable. It is also called arrays. If you want to store multiple values without creating multiple variables, you can use a list.</p>
+<h3 is-upgraded>Creating and Using Lists</h3>
+<pre><code language="language-dart" class="language-dart">void main() {
+List<String> names = ["Raj", "John", "Max"];
+print("Value of names is $names");
+print("Value of names[0] is ${names[0]}"); // index 0
+print("Value of names[1] is ${names[1]}"); // index 1
+print("Value of names[2] is ${names[2]}"); // index 2
+
+// Finding Length of List 
+int length = names.length;  
+print("The Length of names is $length");
+}
+</code></pre>
+<p><strong>Output:</strong></p>
+<pre><code>Value of names is [Raj, John, Max]
+Value of names[0] is Raj
+Value of names[1] is John
+Value of names[2] is Max
+The Length of names is 3
+</code></pre>
+<p><strong>Negative</strong><br>
+: List index always starts with 0. Here names[0] is Raj, names[1] is John and names[2] is Max.</p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Sets in Dart" duration="3">
+        <p>An unordered collection of unique items is called set in Dart. You can store unique data in sets.</p>
+<h3 is-upgraded>Creating and Using Sets</h3>
+<pre><code language="language-dart" class="language-dart">void main() {
+Set<String> weekday = {"Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"};
+print(weekday);
+}
+</code></pre>
+<p><strong>Output:</strong></p>
+<pre><code>{Sun, Mon, Tue, Wed, Thu, Fri, Sat}
+</code></pre>
+<p><strong>Positive</strong><br>
+: Set doesn't print duplicate items - each value can only appear once in a set!</p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Maps in Dart" duration="4">
+        <p>In Dart, a map is an object where you can store data in key-value pairs. Each key occurs only once, but you can use same value multiple times.</p>
+<h3 is-upgraded>Creating and Using Maps</h3>
+<pre><code language="language-dart" class="language-dart">void main() {
+Map<String, String> myDetails = {
+   'name': 'John Doe',
+   'address': 'USA',
+   'fathername': 'Soe Doe'
+};
+// displaying the output
+print(myDetails['name']);
+}
+</code></pre>
+<p><strong>Output:</strong></p>
+<pre><code>John Doe
+</code></pre>
+<p><strong>Positive</strong><br>
+: Maps are perfect for storing structured data like user profiles, configuration settings, or any key-value relationships!</p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="The Var Keyword in Dart" duration="3">
+        <p>In Dart, <strong>var</strong> automatically finds a data type. In simple terms, var says if you don't want to specify a data type, I will find a data type for you.</p>
+<h3 is-upgraded>Using Var for Type Inference</h3>
+<pre><code language="language-dart" class="language-dart">void main(){
+var name = "John Doe"; // String
+var age = 20; // int
+var height = 5.9; // double
+var isStudent = true; // bool
+
+print(name);
+print(age);
+print(height);
+print(isStudent);
+}
+</code></pre>
+<p><strong>Output:</strong></p>
+<pre><code>John Doe
+20
+5.9
+true
+</code></pre>
+<p><strong>Positive</strong><br>
+: The <code>var</code> keyword is convenient for quick prototyping, but explicit types make your code more readable and self-documenting!</p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Runtime Type Checking" duration="3">
+        <p>You can check runtime type in Dart with <code>.runtimeType</code> after the variable name.</p>
+<h3 is-upgraded>Checking Runtime Types</h3>
+<pre><code language="language-dart" class="language-dart">void main() { 
+   var a = 10;
+   print(a.runtimeType); 
+   print(a is int); // true
+}
+</code></pre>
+<p><strong>Output:</strong></p>
+<pre><code>int
+true
+</code></pre>
+<p><strong>Positive</strong><br>
+: Runtime type checking is useful for debugging and ensuring your variables have the expected types!</p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Static vs Dynamic Typing" duration="4">
+        <p>You may have heard of the <strong>statically-typed</strong> language. It means the data type of variables is known at compile time. Similarly, <strong>dynamically-typed</strong> language means data types of variables are known at run time. Dart supports dynamic and static types, so it is called optionally-typed language.</p>
+<h3 is-upgraded>Statically Typed</h3>
+<p>A language is statically typed if the data type of variables is known at compile time. Its main advantage is that the compiler can quickly check the issues and detect bugs.</p>
+<pre><code language="language-dart" class="language-dart">void main() { 
+   var myVariable = 50; // You can also use int instead of var
+   myVariable = "Hello"; // this will give error
+   print(myVariable);
+}
+</code></pre>
+<p><strong>Output:</strong></p>
+<pre><code>Error:
+A value of type 'String' can't be assigned to a variable of type 'int'.
+</code></pre>
+<h3 is-upgraded>Dynamically Typed Example</h3>
+<p>A language is dynamically typed if the data type of variables is known at run time.</p>
+<pre><code language="language-dart" class="language-dart">void main() { 
+   dynamic myVariable = 50;
+   myVariable = "Hello";
+   print(myVariable);
+}
+</code></pre>
+<p><strong>Output:</strong></p>
+<pre><code>Hello
+</code></pre>
+<p><strong>Negative</strong><br>
+: Using static type helps you to prevent writing silly mistakes in code. It's a good habit to use static type in Dart.</p>
+<p><strong>Positive</strong><br>
+: Static typing provides better performance and catches errors at compile time!</p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Practice Exercise" duration="5">
+        <p>Now it's time to practice what you've learned about data types in Dart!</p>
+<h3 is-upgraded>Exercise: Student Management System</h3>
+<p>Create a comprehensive Dart program that demonstrates the use of all data types we've learned.</p>
+<p><strong>Requirements:</strong></p>
+<ol type="1">
+<li>Create variables of all basic data types (int, double, String, bool)</li>
+<li>Create a List of student names</li>
+<li>Create a Map to store student details</li>
+<li>Create a Set of unique course codes</li>
+<li>Perform type conversions</li>
+<li>Use var keyword for some variables</li>
+<li>Check runtime types</li>
+<li>Display all information in a formatted way</li>
+</ol>
+<p><strong>Negative</strong><br>
+: Try to solve this exercise on your own before looking at the solution!</p>
+<p><strong>Positive</strong><br>
+: This exercise covers all the data types we've learned and shows how they work together!</p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Common Mistakes and Best Practices" duration="3">
+        <p>Let's look at some common mistakes when working with data types and best practices to avoid them.</p>
+<h3 is-upgraded>Common Data Type Mistakes</h3>
+<ol type="1">
+<li><strong>Type Mismatch Errors</strong>
+  <pre><code language="language-dart" class="language-dart">// ❌ Wrong
+int age = "25"; // Error: String can't be assigned to int
+
+// ✅ Correct
+int age = 25;
+// or
+int age = int.parse("25");
+</code></pre>
+</li>
+<li><strong>Forgetting Type Conversion</strong>
+  <pre><code language="language-dart" class="language-dart">// ❌ Wrong
+String result = 10 + 20; // Error: int can't be assigned to String
+
+// ✅ Correct
+String result = (10 + 20).toString();
+</code></pre>
+</li>
+</ol>
+<h3 is-upgraded>Best Practices</h3>
+<ol type="1">
+<li><strong>Use Explicit Types for Clarity</strong>
+  <pre><code language="language-dart" class="language-dart">// ✅ Good
+String name = "John";
+int age = 25;
+
+// ❌ Less clear
+var name = "John";
+var age = 25;
+</code></pre>
+</li>
+<li><strong>Handle Type Conversions Safely</strong>
+  <pre><code language="language-dart" class="language-dart">// ✅ Safe conversion
+String numberString = "123";
+int? number = int.tryParse(numberString);
+if (number != null) {
+  print("Number: $number");
+} else {
+  print("Invalid number");
+}
+</code></pre>
+</li>
+</ol>
+<p><strong>Positive</strong><br>
+: Following these best practices will help you write more robust and maintainable Dart code!</p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Next Steps" duration="2">
+        <p>Congratulations! You've completed the comprehensive Data Types in Dart Tutorial. Here's what you've accomplished:</p>
+<h3 is-upgraded>What You've Learned</h3>
+<ul>
+<li>✅ Understanding of all built-in data types in Dart</li>
+<li>✅ Working with Numbers (int, double, num) and rounding</li>
+<li>✅ String manipulation and special characters</li>
+<li>✅ Type conversion between different data types</li>
+<li>✅ Collections (Lists, Maps, Sets) and their operations</li>
+<li>✅ The <code>var</code> keyword and type inference</li>
+<li>✅ Runtime type checking</li>
+<li>✅ Static vs Dynamic typing in Dart</li>
+<li>✅ Best practices and common mistakes</li>
+</ul>
+<h3 is-upgraded>Continue Your Learning Journey</h3>
+<p>To expand your Dart knowledge, consider learning about:</p>
+<ul>
+<li><strong>Operators in Dart</strong> - How to perform operations on different data types</li>
+<li><strong>Control Flow</strong> - Using data types in conditions and loops</li>
+<li><strong>Functions</strong> - Working with data types as parameters and return values</li>
+<li><strong>Null Safety</strong> - Dart's null safety features</li>
+<li><strong>Generics</strong> - Creating type-safe collections</li>
+<li><strong>Classes and Objects</strong> - Creating custom data types</li>
+</ul>
+<h3 is-upgraded>Resources</h3>
+<ul>
+<li><a href="https://dart.dev/guides" target="_blank">Official Dart Documentation</a></li>
+<li><a href="https://dart.dev/guides/language/language-tour" target="_blank">Dart Language Tour</a></li>
+<li><a href="https://dart-tutorial.com" target="_blank">Dart Tutorial Website</a></li>
+<li><a href="https://dartpad.dev" target="_blank">DartPad</a> - Online Dart editor</li>
+</ul>
+<h3 is-upgraded>Final Challenge</h3>
+<p>Create a simple inventory management system that:</p>
+<ul>
+<li>Uses different data types to store product information</li>
+<li>Implements a List to store multiple products</li>
+<li>Uses a Map to store product details</li>
+<li>Performs calculations with numeric data types</li>
+<li>Includes type conversions where necessary</li>
+<li>Displays formatted output</li>
+</ul>
+<p><strong>Positive</strong><br>
+: You now have a solid understanding of all data types in Dart and are ready to build complex applications!</p>
+<p><strong>Negative</strong><br>
+: Remember to always choose the appropriate data type for your specific use case and handle type conversions safely!</p>
+
+
+      </google-codelab-step>
+    
+  </google-codelab>
+
+  <script src="https://storage.googleapis.com/claat-public/native-shim.js"></script>
+  <script src="https://storage.googleapis.com/claat-public/custom-elements.min.js"></script>
+  <script src="https://storage.googleapis.com/claat-public/prettify.js"></script>
+  <script src="https://storage.googleapis.com/claat-public/codelab-elements.js"></script>
+  <script src="//support.google.com/inapp/api.js"></script>
+
+</body>
+</html> 
